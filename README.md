@@ -37,7 +37,7 @@ and secure digital systems.
 
 | Domain | Skills |
 |---|---|
-| Cybersecurity | Network Security, Security Awareness |
+| Cybersecurity | Network Security, Ethical Hacking, Security Awareness |
 | Development | Android Development, Web Development |
 | Programming | Python |
 | Operating Systems | Linux, Windows |
