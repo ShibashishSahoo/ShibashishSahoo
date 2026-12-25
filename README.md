@@ -7,7 +7,7 @@
 
 `Cybersecurity` • `Android Development` • `Web Development`
 
-[Portfolio](https://ShibashishSahoo.github.io/Cyber_Website)
+[Portfolio](https://kanhacreationx07.blogspot.com/)
 
 </div>
 
